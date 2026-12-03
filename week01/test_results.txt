@@ -1,0 +1,9 @@
+﻿7 Lab Files test run
+
+python check_rules.py
+Testing your rules on messages.csv
+Right: 40 out of 40
+
+python check_rules.py tricky
+Testing your rules on tricky_messages.csv
+Right: 10 out of 10
